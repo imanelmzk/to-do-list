@@ -1,0 +1,68 @@
+.App{
+  border: 1px solid #fff9c40b;
+  border-radius: 10px;
+  margin: 100px 100px;
+  padding: 100px 200px;
+  padding-top: 10px;
+  /*background: url("https://miro.medium.com/1*I0KsMn74BK_ot9fUH27pQA.png");*/
+  background-color: #f9a82542;
+}
+body{
+  background-color: #d9d9d9;
+  background: url(src/assets/lol3.jpg);
+  background-size: cover;
+}
+input{
+  border: 1px solid #fff9c40b;
+  border-radius: 5px;
+  padding: 10px 60px;
+  font-size: 16px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: large;
+  background-color: #3e27233d;
+}
+button{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  border: 1px solid #3d3d3d;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 16px;
+  margin-left: 10px;
+  background-color: #9c660e82;
+  color: yellow;
+  cursor: pointer;
+}
+.todolist{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #3e2723;
+  display: flex;
+  flex-direction: column;
+}
+.to-do-container {
+  background-color: #4e4015;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 4px 8px rgba(39, 86, 225, 0.862);
+} 
+.to-do-container ul li {
+  width: 180px;
+  overflow-wrap: break-word;
+  list-style-type: "⭐";
+  cursor: pointer;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.done {
+  text-decoration: line-through;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trash {
+  cursor: pointer;
+}
